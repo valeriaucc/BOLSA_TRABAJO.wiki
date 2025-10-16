@@ -1,8 +1,8 @@
-# 2. Requerimientos Funcionales (RF)
+#  Requerimientos Funcionales (RF)
 
 ---
 
-## 2.1 Gestión de Usuarios
+##  Gestión de Usuarios
 
 ### RF1
 |Identificador|RF-001|  
