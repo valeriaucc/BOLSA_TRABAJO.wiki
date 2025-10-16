@@ -1,7 +1,6 @@
 
----
 
-##  Gestión de Usuarios
+## 1. Gestión de Usuarios
 
 ### RF1
 |Identificador|RF-001|  
@@ -47,7 +46,7 @@
 
 ---
 
-## 2.2 Gestión de Ofertas de Trabajo
+## 2. Gestión de Ofertas de Trabajo
 
 ### RF8
 |Identificador|RF-008|  
@@ -93,7 +92,7 @@
 
 ---
 
-## 2.3 Gestión de Postulaciones
+## 3. Gestión de Postulaciones
 
 ### RF15
 |Identificador|RF-015|  
@@ -133,7 +132,7 @@
 
 ---
 
-## 2.4 Administración del Sistema
+## 4. Administración del Sistema
 
 ### RF21
 |Identificador|RF-021|  
