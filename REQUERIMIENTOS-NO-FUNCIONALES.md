@@ -1,4 +1,4 @@
-
+---
 
 ## 1. Plataforma y Arquitectura
 
