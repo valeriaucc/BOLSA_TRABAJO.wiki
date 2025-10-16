@@ -1,6 +1,6 @@
 
 
-##  Plataforma y Arquitectura
+## 1. Plataforma y Arquitectura
 
 ### RNF1
 |Identificador|RNF-001|  
@@ -28,7 +28,7 @@
 
 ---
 
-## 3.2 Seguridad
+## 2. Seguridad
 
 ### RNF5
 |Identificador|RNF-005|  
@@ -44,7 +44,7 @@
 
 ---
 
-## 3.3 Rendimiento
+## 3. Rendimiento
 
 ### RNF7
 |Identificador|RNF-007|  
@@ -54,7 +54,7 @@
 
 ---
 
-## 3.4 Usabilidad y Documentación
+## 4. Usabilidad y Documentación
 
 ### RNF9
 |Identificador|RNF-009|  
@@ -76,7 +76,7 @@
 
 ---
 
-## 3.5 Mantenibilidad
+## 5. Mantenibilidad
 
 ### RNF12
 |Identificador|RNF-012|  
